@@ -11,3 +11,7 @@ def test_returns_another_number_as_text():
 def test_returns_fizz_for_multiple_of_3():
     assert fizzbuzz(3) == "Fizz"
 
+def test_returns_buzz_for_multiple_of_5():
+    assert fizzbuzz(5) == "Buzz"
+
+

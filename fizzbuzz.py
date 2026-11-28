@@ -1,5 +1,6 @@
 def fizzbuzz(number):
     if number % 3 == 0:
         return "Fizz"
-    else:
-        return str(number)
+    if number % 5 == 0:
+        return "Buzz"
+    return str(number)
